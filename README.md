@@ -63,4 +63,4 @@ Pro Frage sollten mindestens drei falsche Antworten angegeben werden. Die Reihen
 
 ## Lizenz
 
-Lizenz nach Wahl ergänzen, z. B. MIT für den Code.
+Dieses Projekt steht unter der MIT-Lizenz. Du darfst den Code frei nutzen, kopieren, ändern und weitergeben, solange der Lizenzhinweis erhalten bleibt. Die Software wird ohne Gewährleistung bereitgestellt.
